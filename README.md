@@ -40,3 +40,11 @@ Full details are logged in `test-log.md`:
 
 ## 7. Live App Link
 - **Streamlit Community Cloud:** `http://10.128.7.112:8501`
+
+  ## 8. Demo
+
+  
+
+https://github.com/user-attachments/assets/54c8d9af-807f-4383-8820-cbb2f6f68b7e
+
+
